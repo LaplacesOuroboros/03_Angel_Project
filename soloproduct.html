@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus 1999 — Product</title>
+    <!-- Google Fonts: Roboto -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="/CSS/soloproduct.css" />
+  </head>
+  <body>
+
+    <!-- =====================
+         HEADER
+    ===================== -->
+    <header class="site-header">
+      <div class="header-inner">
+
+        <!-- Logo -->
+        <div class="logo">
+          <a href="index.html" class="logo-link">Logo Image</a>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="products.html" class="nav-link">All Goods</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="#" class="nav-link">Contact Us</a></li>
+            <!-- Cart icon -->
+            <li class="nav-item">
+              <a href="#" class="nav-link nav-cart" aria-label="Shopping cart">
+                <svg
+                  class="cart-icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                  <line x1="3" y1="6" x2="21" y2="6"/>
+                  <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+
+    <!-- =====================
+         MAIN CONTENT
+    ===================== -->
+    <main class="site-main">
+
+      <!-- =====================
+           PRODUCT DETAIL — two-column layout
+      ===================== -->
+      <section class="product-detail" aria-label="Product detail">
+
+        <!-- Left column: image gallery -->
+        <div class="gallery-col">
+
+          <!-- Main display image -->
+          <div class="main-image-wrapper">
+            <img
+              id="main-product-image"
+              src="https://picsum.photos/seed/prod-main/500/480"
+              alt="Main product image"
+              class="main-image"
+            />
+          </div>
+
+          <!-- Thumbnail strip -->
+          <div class="thumbnail-strip" role="list" aria-label="Product image thumbnails">
+
+            <button
+              class="thumb-btn active"
+              aria-label="View image 1"
+              data-src="https://picsum.photos/seed/prod-main/500/480"
+              role="listitem"
+            >
+              <img src="https://picsum.photos/seed/prod-main/120/120" alt="Thumbnail 1" class="thumb-image" />
+            </button>
+
+            <button
+              class="thumb-btn"
+              aria-label="View image 2"
+              data-src="https://picsum.photos/seed/prod-th2/500/480"
+              role="listitem"
+            >
+              <img src="https://picsum.photos/seed/prod-th2/120/120" alt="Thumbnail 2" class="thumb-image" />
+            </button>
+
+            <button
+              class="thumb-btn"
+              aria-label="View image 3"
+              data-src="https://picsum.photos/seed/prod-th3/500/480"
+              role="listitem"
+            >
+              <img src="https://picsum.photos/seed/prod-th3/120/120" alt="Thumbnail 3" class="thumb-image" />
+            </button>
+
+            <button
+              class="thumb-btn"
+              aria-label="View image 4"
+              data-src="https://picsum.photos/seed/prod-th4/500/480"
+              role="listitem"
+            >
+              <img src="https://picsum.photos/seed/prod-th4/120/120" alt="Thumbnail 4" class="thumb-image" />
+            </button>
+
+            <button
+              class="thumb-btn"
+              aria-label="View image 5"
+              data-src="https://picsum.photos/seed/prod-th5/500/480"
+              role="listitem"
+            >
+              <img src="https://picsum.photos/seed/prod-th5/120/120" alt="Thumbnail 5" class="thumb-image" />
+            </button>
+
+          </div>
+          <!-- /thumbnail-strip -->
+
+        </div>
+        <!-- /gallery-col -->
+
+        <!-- Right column: product info -->
+        <div class="info-col">
+
+          <!-- Title & subtitle -->
+          <h1 class="product-title">Title — Product Name</h1>
+          <p class="product-subtitle">Chinese Name</p>
+
+          <!-- Price -->
+          <p class="product-price">Price</p>
+
+          <!-- Stock status -->
+          <p class="stock-status">In Stock / Preorder / Not in Stock</p>
+          <p class="stock-eta">(If Preorder) ETA: September 2026</p>
+
+          <!-- Quantity + Add to cart -->
+          <div class="purchase-row">
+
+            <!-- Quantity stepper -->
+            <div class="quantity-stepper" role="group" aria-label="Quantity">
+              <button class="qty-btn" id="qty-minus" aria-label="Decrease quantity">-</button>
+              <input
+                type="number"
+                id="qty-input"
+                class="qty-input"
+                value="1"
+                min="1"
+                aria-label="Quantity"
+              />
+              <button class="qty-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+
+            <!-- Add to cart button -->
+            <button class="btn-add-to-cart" type="button">Add to cart</button>
+
+          </div>
+
+          <!-- Product notices -->
+          <!-- <p class="product-notice">
+            This is a pre-order item. For confirmed order, notifications will be
+            sent via email and dms once your package has been received by us and
+            is ready to be shipped.
+          </p>
+
+          <p class="product-notice">
+            This is an out-of-stock item. You may contact us if we are able to
+            help you find what you are looking for. -->
+          </p>
+
+        </div>
+        <!-- /info-col -->
+
+      </section>
+      <!-- /product-detail -->
+
+      <!-- =====================
+           TABBED CONTENT SECTION
+      ===================== -->
+      <section class="tabs-section" aria-label="Product information tabs">
+
+        <!-- Tab navigation -->
+        <nav class="tab-nav" aria-label="Product tabs">
+          <button class="tab-btn active" data-tab="specifications" aria-selected="true" role="tab">
+            Specification
+          </button>
+          <button class="tab-btn" data-tab="additional-images" aria-selected="false" role="tab">
+            Additional Images
+          </button>
+        </nav>
+
+        <!-- Tab panels -->
+        <div class="tab-panels">
+
+          <!-- Specifications panel -->
+          <article id="specifications" class="tab-panel active" role="tabpanel" aria-label="Specifications">
+            <table class="spec-table">
+              <tbody>
+                <tr class="spec-row">
+                  <th class="spec-key">Release Date</th>
+                  <td class="spec-val">September-2026</td>
+                  <th class="spec-key">Retail Price</th>
+                  <td class="spec-val">69 CNY</td>
+                </tr>
+                <tr class="spec-row">
+                  <th class="spec-key">Brand</th>
+                  <td class="spec-val">BLUEPOCH</td>
+                  <th class="spec-key">Category</th>
+                  <td class="spec-val">Plush</td>
+                </tr>
+                <tr class="spec-row">
+                  <th class="spec-key">Series Title</th>
+                  <td class="spec-val" colspan="3">Reverse: 1999</td>
+                </tr>
+                <tr class="spec-row">
+                  <th class="spec-key">Character Name</th>
+                  <td class="spec-val" colspan="3">Medicine Pocket, Enigma, Marcus, Hissabeth</td>
+                </tr>
+                <tr class="spec-row">
+                  <th class="spec-key">Specification</th>
+                  <td class="spec-val" colspan="3">Text (expand downwards if needed)</td>
+                </tr>
+                <tr class="spec-row">
+                  <th class="spec-key">Detail</th>
+                  <td class="spec-val" colspan="3">Text (expand downwards if needed)</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <!-- Additional Images panel -->
+          <article id="additional-images" class="tab-panel" role="tabpanel" aria-label="Additional Images">
+            <div class="additional-image-grid">
+              <img
+                src="https://picsum.photos/seed/prod-add1/600/340"
+                alt="Additional product image 1"
+                class="additional-image"
+              />
+              <img
+                src="https://picsum.photos/seed/prod-add2/600/340"
+                alt="Additional product image 2"
+                class="additional-image"
+              />
+            </div>
+          </article>
+
+        </div>
+        <!-- /tab-panels -->
+
+      </section>
+      <!-- /tabs-section -->
+
+    </main>
+
+    <!-- =====================
+         FOOTER
+    ===================== -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-text">
+          &copy; 2026, Based Ouroboros
+          <span class="footer-sep">|</span>
+          <a href="#" class="footer-link">Shipping policy</a>
+          <span class="footer-sep">|</span>
+          <a href="#" class="footer-link">Terms of service</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- =====================
+         INTERACTIVE SCRIPTS
+    ===================== -->
+    <script>
+      /* --- Thumbnail switcher --- */
+      var thumbBtns = document.querySelectorAll('.thumb-btn');
+      var mainImage = document.getElementById('main-product-image');
+
+      thumbBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          thumbBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          mainImage.src = btn.getAttribute('data-src');
+        });
+      });
+
+      /* --- Style select → swap main image seed --- */
+      var styleSelect = document.getElementById('style-select');
+      var styleSeeds  = { 'style-a': 'prod-styA', 'style-b': 'prod-styB', 'style-c': 'prod-styC' };
+
+      styleSelect.addEventListener('change', function () {
+        var seed = styleSeeds[styleSelect.value];
+        if (seed) { mainImage.src = 'https://picsum.photos/seed/' + seed + '/500/480'; }
+      });
+
+      /* --- Quantity stepper --- */
+      var qtyInput = document.getElementById('qty-input');
+      document.getElementById('qty-minus').addEventListener('click', function () {
+        var v = parseInt(qtyInput.value, 10);
+        if (v > 1) { qtyInput.value = v - 1; }
+      });
+      document.getElementById('qty-plus').addEventListener('click', function () {
+        qtyInput.value = parseInt(qtyInput.value, 10) + 1;
+      });
+
+      /* --- Tab switcher --- */
+      var tabBtns   = document.querySelectorAll('.tab-btn');
+      var tabPanels = document.querySelectorAll('.tab-panel');
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-tab');
+          tabBtns.forEach(function (b) { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+          tabPanels.forEach(function (p) { p.classList.remove('active'); });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          document.getElementById(target).classList.add('active');
+        });
+      });
+    </script>
+
+  </body>
+</html>
